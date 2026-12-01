@@ -18,70 +18,71 @@ const projects: Project[] = [
   {
     title: "Aergia",
     slug: "aergia",
-    link: "https://github.com/riasat-mahbub/aergia-new",
+    link: "https://rmahbub.com/aergia",
     mediaType: "video",
     poster: "/videos/aergia-poster.webp",
     summary:
       "A CV builder that makes the path from editing to a finished PDF feel direct.",
     highlights: [
-      "Built a self-hosted full-stack CV platform for reusable career library, application tracking, PDF import/export, and tailored resume generation using Tanstack start, React, FastAPI and Playwright.",
-      "Developed a customizable document engine with drag-and-drop editing, multiple templates, and synchronized live preview and PDF rendering.",
-      "Built a local requirement-analysis pipeline using GLiNER2 to match job requirements against candidate evidence and generate editable, tailored CVs.",
+      "Built a self-hosted CV platform for reusable career data, application tracking, PDF import/export, and tailored CV generation using React, FastAPI, SQLAlchemy, Playwright, SQLite, and Docker with per-section controls, and live PDF preview.",
+      "Developed a drag-and-drop document engine with 3 built-in templates, up to 18 section-level customization controls, field-level overrides, and synchronized live preview and PDF rendering.",
+      "Fine-tuned a job matching model that takes user qualifications and matches it with job descriptions with 95.7% accuracy.",
+      "Created 3 system templates along with 9 different sections and 18 customization options for each, letting both users and AI agents tailor CVs.",
     ],
-    tags: ["React", "FastAPI", "PDF Generation", "SQLite", "Resume Builder", "TanStack", "Docker", "Vite", "Playwright"],
+    tags: ["FastAPI", "Docker", "React", "TanStack", "Vite", "Playwright", "SQLite"],
   },
   {
     title: "Tandnevis",
     slug: "tandnevis",
-    link: "https://github.com/riasat-mahbub/tandnevis",
+    link: "https://rmahbub.com/tandnevis",
     releases: "https://github.com/riasat-mahbub/tandnevis/releases",
     mediaType: "video",
     summary:
       "A local-first desktop writing studio for outlining chapters, breaking scenes into beats, and drafting prose in one workspace.",
     highlights: [
-      "Build your cast from 58 stock character templates across 7 categories, guide scenes with 24 emotion blocks and 18 tone blocks, and map relationships before and after each scene.",
-      "Use ChatGPT to generate a scene outline from a summary. Review the proposed beats, edit them in your scene, then generate and review prose based on the summary and beats.",
-      "Export a scene, chapter, or full manuscript in 3 formats (Markdown, plain text, and HTML). Portable builds run on Windows and Linux.",
+      "Built 2 ChatGPT drafting workflows for supported Windows builds. Both use scene notes, character profiles, and tone cues to generate scene beats or draft prose, and writers can review the streamed drafts before applying them.",
+      "Seeded new projects with 24 emotion presets and 18 tone presets, each with writing guidance and an example. Added 58 stock character templates across 7 categories to the character wizard.",
+      "Built a local-first editor with chapter and scene outlines, a character relationship graph, and 3 manuscript export formats (Markdown, plain text, and HTML).",
+      "Automated portable releases for 2 desktop platforms (Windows and Linux) with GitHub Actions and recorded the feature tour with Playwright and FFmpeg.",
     ],
     tags: ["Tauri", "Rust", "React", "TypeScript", "SQLite"],
   },
   {
     title: "Project Tracker",
     slug: "project-tracker",
-    link: "https://github.com/riasat-mahbub/project-tracker-unified",
+    link: "https://rmahbub.com/project-tracker",
     mediaType: "video",
     poster: "/videos/project-tracker-poster.webp",
     summary:
       "A reusable memory layer that helps coding agents keep project context close to the work.",
     highlights: [
-      "Built a persistent knowledge-graph system for AI coding agents, linking bugs, features, tasks, decisions,affected files, dependencies, and backlinks across a codebase.",
+      "Built a persistent knowledge-graph system for AI coding agents, linking bugs, features, tasks, decisions, affected files, dependencies, and backlinks across a codebase.",
       "Developed a CLI for creating, updating, searching, validating, rebuilding, and repairing project state, with generated dashboards and machine-readable graph output.",
       "Implemented BM25, fuzzy, regex, and exact-phrase search to help agents retrieve relevant project context before making code changes.",
+      "Added reusable integrations for Codex, Claude Code, OpenCode, Pi, and other agent harnesses.",
     ],
     tags: [
-      "Skill",
-      "Markdown",
-      "YAML",
-      "Knowledge Graph",
       "Python",
       "Information Retrieval",
       "BM25",
+      "Knowledge Graphs",
+      "PyYAML",
       "JSON",
     ],
   },
   {
     title: "MBuddy",
     slug: "mbuddy",
-    link: "https://github.com/riasat-mahbub/MBuddy",
+    link: "https://rmahbub.com/mbuddy",
     mediaType: "image",
     image: "/images/MBuddy.png",
     summary: "A unified media database for unusually specific recommendations.",
     highlights: [
-      "Indexes manga, anime, manhwa, games, movies, TV, and novels in one catalog.",
-      "Uses semantic search across 189,000+ entries to make discovery feel natural.",
-      "Ingests data from five sources with a FastAPI and SQLite backend.",
+      "Built a local manga/anime recommendation engine that turns free-form queries into ranked recommendations across 350,000+ entries.",
+      "Designed a custom RAG pipeline that unifies community data from seven major anime and manga databases into a common recommendation dataset.",
+      "Combined semantic embeddings, metadata signals, and textual search in a hybrid retrieval pipeline for more context-aware recommendations.",
     ],
-    tags: ["Python", "FastAPI", "SQLite", "Embeddings", "Recommender"],
+    tags: ["FastAPI", "Jupyter", "SQLite", "Python", "Hugging Face", "SQLite-vector", "Docker"],
   },
 ];
 ---
@@ -273,7 +274,7 @@ const projects: Project[] = [
                   rel="noopener noreferrer"
                   class="group inline-flex items-center gap-2 text-sm font-semibold text-[var(--white)] transition-colors duration-300 hover:text-[var(--sec)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--sec)]"
                 >
-                  View on GitHub
+                  View project
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 24 24"

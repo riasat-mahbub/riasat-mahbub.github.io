@@ -41,6 +41,7 @@ export default defineConfig({
     "/project-tracker": "https://github.com/riasat-mahbub/project-tracker-unified",
     "/tracker-skill": "https://github.com/riasat-mahbub/project-tracker-skill",
     "/portfolio": "https://github.com/riasat-mahbub/riasat-mahbub.github.io",
+    "/tandnevis": "https://github.com/riasat-mahbub/tandnevis",
     "/mbuddy": "https://github.com/riasat-mahbub/MBuddy",
   },
   build: {
